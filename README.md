@@ -2,7 +2,7 @@
 
 Analysing why employees leave a company and predicting which employees are at risk of leaving, using **Python, SQL and Power BI**.
 
-**Live demo (risk predictor app):** LIVE_URL_PLACEHOLDER
+**Live demo (risk predictor app):** https://employee-attrition-predictor-c1rs.onrender.com
 *(Free hosting: the first visit after a quiet period can take about a minute to wake up.)*
 
 **Full project report:** [reports/Employee Attrition Analysis - Project Report.pdf](reports/Employee%20Attrition%20Analysis%20-%20Project%20Report.pdf)
