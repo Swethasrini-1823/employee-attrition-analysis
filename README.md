@@ -5,6 +5,8 @@ Analysing why employees leave a company and predicting which employees are at ri
 **Live demo (risk predictor app):** https://employee-attrition-predictor-c1rs.onrender.com
 *(Free hosting: the first visit after a quiet period can take about a minute to wake up.)*
 
+**Presentation:** [presentation/Employee Attrition Analysis - Presentation.pdf](presentation/Employee%20Attrition%20Analysis%20-%20Presentation.pdf)
+
 **Full project report:** [reports/Employee Attrition Analysis - Project Report.pdf](reports/Employee%20Attrition%20Analysis%20-%20Project%20Report.pdf)
 
 ![Power BI dashboard - Overview](reports/dashboard/01_overview.png)
@@ -70,9 +72,9 @@ Top drivers from the model: overtime, Laboratory Technician / Sales Representati
 ![Animated view](reports/dashboard/04_animated_view.png)
 
 ## Streamlit risk predictor
-| High-risk example | Low-risk example |
-|---|---|
-| ![High](reports/app/high_risk_example.png) | ![Low](reports/app/low_risk_example.png) |
+Live at https://employee-attrition-predictor-c1rs.onrender.com. Enter an employee's details and get a colour-coded risk score with the factors pushing it up or down.
+
+<img src="reports/app/app_screenshot.png" width="520" alt="Streamlit app">
 
 ## Recommendations for HR
 1. **Reduce and monitor overtime**, especially in Sales. Add compensation or time off for overtime.
