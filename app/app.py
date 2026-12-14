@@ -33,9 +33,9 @@ st.markdown("""
 .kpi .l { font-size: .8rem; color: #64748B; text-transform: uppercase; letter-spacing: .04em; }
 .kpi.pink { border-top-color: #F43F5E; } .kpi.teal { border-top-color: #14B8A6; } .kpi.amber { border-top-color: #F59E0B; }
 .section { font-weight: 700; color: #4F46E5; font-size: 1.02rem; margin: 6px 0 2px; }
-[data-testid="stForm"] { background: white; border: none; border-radius: 18px; padding: 22px 24px;
+[data-testid="stVerticalBlockBorderWrapper"] { background: white; border: none; border-radius: 18px; padding: 22px 24px;
                          box-shadow: 0 6px 22px rgba(15,23,42,.07); }
-.stFormSubmitButton button, [data-testid="stFormSubmitButton"] button {
+.stButton button {
     background: linear-gradient(90deg, #4F46E5, #F43F5E) !important; color: white !important; border: none !important;
     border-radius: 12px !important; font-weight: 700 !important; font-size: 1.05rem !important; padding: .7rem 0 !important; }
 .result { border-radius: 18px; padding: 24px 26px; color: white; margin-top: 18px;
@@ -84,7 +84,8 @@ SAT = {1: "1 - Low", 2: "2 - Medium", 3: "3 - High", 4: "4 - Very High"}
 WLB = {1: "1 - Bad", 2: "2 - Good", 3: "3 - Better", 4: "4 - Best"}
 
 # ---------------------------------------------------------------- form
-with st.form("employee"):
+# Not a st.form: the job-role list must update as soon as the department changes
+with st.container(border=True):
     c1, c2 = st.columns(2)
     with c1:
         st.markdown('<div class="section">👤 Personal</div>', unsafe_allow_html=True)
@@ -109,7 +110,7 @@ with st.form("employee"):
         job_sat = st.select_slider("Job satisfaction", options=[1, 2, 3, 4], value=3, format_func=SAT.get)
         env_sat = st.select_slider("Environment satisfaction", options=[1, 2, 3, 4], value=3, format_func=SAT.get)
         wlb = st.select_slider("Work-life balance", options=[1, 2, 3, 4], value=3, format_func=WLB.get)
-    submitted = st.form_submit_button("🔍 Predict attrition risk", use_container_width=True)
+    submitted = st.button("🔍 Predict attrition risk", use_container_width=True, type="primary")
 
 PRETTY = {
     "OverTime_Yes": "Works overtime", "OverTime_No": "No overtime",
