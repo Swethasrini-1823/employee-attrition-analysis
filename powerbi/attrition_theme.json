@@ -1,0 +1,69 @@
+{
+  "name": "Attrition Pro",
+  "dataColors": ["#4F46E5", "#F43F5E", "#14B8A6", "#F59E0B", "#8B5CF6", "#0EA5E9", "#EC4899", "#22C55E"],
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "tableAccent": "#4F46E5",
+  "good": "#14B8A6",
+  "neutral": "#F59E0B",
+  "bad": "#F43F5E",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1E293B" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1E293B" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1E293B" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#475569" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 12 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#94A3B8" } }, "position": "Outer", "preset": "BottomRight", "transparency": 70 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#1E293B" } }, "fontSize": 12, "bold": true }],
+        "visualHeader": [{ "show": true }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#EEF2FF" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E0E7FF" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#4F46E5" } }, "fontSize": 26 }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#64748B" } }, "fontSize": 10 }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "labels": [{ "show": true, "color": { "solid": { "color": "#1E293B" } } }],
+        "valueAxis": [{ "gridlineShow": false }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "labels": [{ "show": true, "color": { "solid": { "color": "#1E293B" } } }],
+        "valueAxis": [{ "gridlineShow": false }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "labels": [{ "show": true, "labelStyle": "Category, percent of total" }],
+        "legend": [{ "show": true, "position": "Bottom" }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "total": [{ "totals": false }],
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#4F46E5" } }, "bold": true }],
+        "values": [{ "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "backColorSecondary": { "solid": { "color": "#F5F7FF" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#4F46E5" } }, "bold": true }]
+      }
+    }
+  }
+}

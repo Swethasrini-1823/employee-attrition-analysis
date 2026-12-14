@@ -1,0 +1,47 @@
+// =====================================================================
+// Power BI DAX measures for the Employee Attrition dashboard
+// Table name in Power BI: Employees  (from attrition_powerbi_data.xlsx)
+// How to add: Home -> New measure -> paste ONE measure -> press Enter. Repeat.
+// =====================================================================
+
+Total Employees = COUNTROWS(Employees)
+
+Employees Left = CALCULATE(COUNTROWS(Employees), Employees[Attrition] = "Yes")
+
+Active Employees = CALCULATE(COUNTROWS(Employees), Employees[Attrition] = "No")
+
+Attrition Rate = DIVIDE([Employees Left], [Total Employees])
+// Format as Percentage (Measure tools -> Format -> Percentage, 1 decimal)
+
+Avg Monthly Income = AVERAGE(Employees[MonthlyIncome])
+
+Avg Age = AVERAGE(Employees[Age])
+
+Avg Years At Company = AVERAGE(Employees[YearsAtCompany])
+
+Avg Job Satisfaction = AVERAGE(Employees[JobSatisfaction])
+
+Avg Risk Score = AVERAGE(Employees[RiskScore])
+// Format as Percentage
+
+High Risk Active Employees =
+CALCULATE(
+    COUNTROWS(Employees),
+    Employees[RiskLevel] = "High",
+    Employees[Attrition] = "No"
+)
+
+Overtime Attrition Rate =
+CALCULATE([Attrition Rate], Employees[OverTime] = "Yes")
+
+No Overtime Attrition Rate =
+CALCULATE([Attrition Rate], Employees[OverTime] = "No")
+
+// ---------------------------------------------------------------------
+// Sort order for the band columns
+// The Excel file already contains AgeGroupSort, SalaryBandSort, ExperienceBandSort,
+// JobSatisfactionSort and RiskLevelSort. In Power BI select a band column
+// (e.g. AgeGroup) -> Column tools -> Sort by column -> AgeGroupSort.
+// (Don't create these as DAX calculated columns: Power BI gives a
+//  "circular dependency" error when you sort a column by a column calculated from it.)
+// ---------------------------------------------------------------------
